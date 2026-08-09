@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkyTrav | One-Stop Travel Solutions | Calicut, India</title>
+<meta name="description" content="SkyTrav offers holiday packages, group bookings, air tickets, visa assistance and custom tours. Exclusive fares to Dubai, Qatar, Oman, Saudi Arabia &amp; Bahrain. Based in Calicut, India.">
+<meta name="keywords" content="SkyTrav, travel agency Calicut, holiday packages Kerala, Dubai flight tickets, Qatar visa assistance, Gulf fares Calicut, Kerala tour operator, group bookings, air tickets Calicut">
+<meta name="robots" content="index, follow">
+<meta name="author" content="SkyTrav">
+<link rel="canonical" href="https://yaduev.in/skytrav/index.html">
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SkyTrav">
+<meta property="og:title" content="SkyTrav | One-Stop Travel Solutions | Calicut, India">
+<meta property="og:description" content="Holiday packages, group bookings, air tickets, visa assistance &amp; custom tours — plus exclusive fares to Dubai, Qatar, Oman, Saudi Arabia &amp; Bahrain.">
+<meta property="og:image" content="https://yaduev.in/skytrav/images/hero-bg.jpg">
+<meta property="og:url" content="https://yaduev.in/skytrav/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SkyTrav | One-Stop Travel Solutions | Calicut, India">
+<meta name="twitter:description" content="Holiday packages, group bookings, air tickets, visa assistance &amp; custom tours — plus exclusive fares to Dubai, Qatar, Oman, Saudi Arabia &amp; Bahrain.">
+<meta name="twitter:image" content="https://yaduev.in/skytrav/images/hero-bg.jpg">
+
+<link rel="icon" type="image/png" href="images/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<!-- Structured data: helps search engines show SkyTrav as a local travel agency with rich results -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "SkyTrav",
+  "image": "https://yaduev.in/skytrav/images/logo.png",
+  "url": "https://yaduev.in/skytrav/index.html",
+  "telephone": "+91-8086-123-456",
+  "email": "hello@skytrav.in",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Hilite Business Park",
+    "addressLocality": "Calicut",
+    "addressRegion": "Kerala",
+    "addressCountry": "IN"
+  },
+  "areaServed": ["India", "United Arab Emirates", "Qatar", "Oman", "Saudi Arabia", "Bahrain"],
+  "priceRange": "₹₹",
+  "sameAs": []
+}
+</script>
+</head>
+<body>
+
+<!-- ============ PRELOADER ============
+     Flight-path loading animation shown while the page's assets load.
+     Removed automatically by script.js once window "load" fires (with a
+     safety timeout). Purely cosmetic — safe to delete this block, the
+     matching CSS in style.css, and the "Preloader" section of script.js. -->
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <div class="preloader-path">
+      <svg viewBox="0 0 220 70">
+        <path class="preloader-track" d="M4,55 C60,10 160,10 216,55"/>
+      </svg>
+      <svg class="preloader-plane" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" style="position:absolute; top:0; left:0;">
+        <path d="M22 2 2 9l7 3 2 7 4-5 6-11z"/>
+      </svg>
+    </div>
+    <p class="preloader-word">Sky<span>Trav</span></p>
+    <div class="preloader-dots"><i></i><i></i><i></i></div>
+  </div>
+</div>
+
+<!-- ============ EXCLUSIVE FARES POPUP ============ -->
+<div class="fares-popup-overlay" id="faresPopup" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="faresPopupTitle">
+  <div class="fares-popup">
+    <button class="fares-popup-close" data-fares-close aria-label="Close popup">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <span class="fares-popup-badge">✈ LIMITED-TIME OFFER</span>
+    <h3 id="faresPopupTitle">Exclusive Fares Available for <span>Dubai, Qatar, Oman, Saudi &amp; Bahrain</span></h3>
+    <p>Book now and lock in SkyTrav's best Gulf fares before prices go up. Limited seats on every route.</p>
+    <ul class="fares-popup-countries">
+      <li>🇦🇪 Dubai</li>
+      <li>🇶🇦 Qatar</li>
+      <li>🇴🇲 Oman</li>
+      <li>🇸🇦 Saudi Arabia</li>
+      <li>🇧🇭 Bahrain</li>
+    </ul>
+    <div class="fares-popup-actions">
+      <a href="contact.html" class="btn btn-primary btn-lg" data-fares-close>
+        Get Best Price
+        <span class="btn-icon-circle dark">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </span>
+      </a>
+      <button class="fares-popup-later" data-fares-close type="button">Maybe later</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="brand">
+      <img src="images/logo.png" alt="SkyTrav - Sky High Fun" class="brand-logo">
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <ul class="nav-list">
+        <li><a href="#home" class="nav-link active-link">Home</a></li>
+        <li><a href="packages.html" class="nav-link">Packages</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+918086123456" class="header-phone">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>+91 8086 123 456</span>
+      </a>
+      <a href="#contact" class="btn btn-primary btn-plan">
+        Plan My Trip
+        <span class="btn-icon-circle">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- mobile slide menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mobile-nav-link">Home</a></li>
+      <li><a href="packages.html" class="mobile-nav-link">Packages</a></li>
+      <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+      <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <a href="tel:+918086123456" class="header-phone mobile-phone">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>+91 8086 123 456</span>
+    </a>
+    <a href="#contact" class="btn btn-primary btn-plan mobile-plan-btn">Plan My Trip</a>
+  </div>
+</header>
+<div class="menu-overlay" id="menuOverlay"></div>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-media">
+      <!-- ROTATING HERO BANNER: several images crossfade every 5s (see
+           script.js "Hero background slider"). Add/remove <img class="hero-slide">
+           tags here to change how many rotate — the dots below update
+           automatically. First slide gets is-active so it's visible before JS runs. -->
+      <div class="hero-slides">
+        <img src="images/hero-bg1.jpg" alt="Traveller looking at mountain sunrise" class="hero-media-img hero-slide is-active">
+        <img src="images/hero-bg2.jpg" alt="Boat and Beach" class="hero-media-img hero-slide">
+      </div>
+      <div class="hero-dots" id="heroDots" aria-hidden="true"></div>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <span class="eyebrow">YOUR JOURNEY. OUR PASSION.</span>
+        <h1 class="hero-title">One-Stop Travel<br><span class="text-accent">Solutions</span></h1>
+        <p class="hero-subtitle">Holiday Packages | Group Bookings | Air Tickets | Visa Assistance | Custom Tours</p>
+
+        <ul class="hero-quicklinks">
+          <li>
+            <span class="quick-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22c2-6 6-10 10-10s8 4 10 10"/><path d="M12 12c2-4 2-8 0-10-2 2-2 6 0 10z"/></svg>
+            </span>
+            <span>Holiday Packages</span>
+          </li>
+          <li>
+            <span class="quick-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.6"/><path d="M2 21c0-3.5 2.7-6.3 6-6.3s6 2.8 6 6.3"/><path d="M14.5 15.2c2.6.3 4.5 2.7 4.5 5.8"/></svg>
+            </span>
+            <span>Group Bookings</span>
+          </li>
+          <li>
+            <span class="quick-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3 3 17M8 5 2 11l3 3M19 13l-6 6-3-3"/></svg>
+            </span>
+            <span>Air Tickets</span>
+          </li>
+          <li>
+            <span class="quick-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8 18c.5-2 2-3 4-3s3.5 1 4 3"/></svg>
+            </span>
+            <span>Visa Assistance</span>
+          </li>
+        </ul>
+
+        <p class="hero-location">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Based in Calicut, India
+        </p>
+        <a href="#contact" class="hero-address"><strong>Hilite Business Park, Calicut, India</a>
+
+        <a href="packages.html" class="btn btn-primary btn-lg">
+          Explore Packages
+          <span class="btn-icon-circle dark">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TOP DESTINATIONS ============ -->
+  <section class="section destinations" id="packages">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Top Destinations</h2>
+        <a href="packages.html" class="link-arrow">View All Destinations
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <div class="dest-grid" id="destGrid">
+
+        <!-- Each card links into packages.html, straight to that destination's
+             section (e.g. packages.html#kerala). Maldives & Dubai aren't in the
+             packages page yet, so they link to the top of it for now — once you
+             add those packages, just point their href at "packages.html#your-id"
+             the same way Munnar & Manali do below. -->
+        <a class="dest-card" href="packages.html">
+          <!-- IMAGE PLACEHOLDER: Maldives — overwater villas / turquoise lagoon. Recommended 600x750px -->
+           <img src="images/maldives.jpg" alt="Maldives" class="dest-img" loading="lazy">
+          <div class="dest-card-overlay">
+            <h3>Maldives</h3>
+            <p>Paradise Awaits</p>
+            <span class="price-badge">From ₹35,999</span>
+          </div>
+        </a>
+
+        <a class="dest-card" href="packages.html">
+          <!-- IMAGE PLACEHOLDER: Dubai — skyline with Burj Khalifa at dusk. Recommended 600x750px -->
+          <img src="images/dubai.jpg" alt="Dubai" class="dest-img" loading="lazy">
+          <div class="dest-card-overlay">
+            <h3>Dubai</h3>
+            <p>Luxury Redefined</p>
+            <span class="price-badge">From ₹24,999</span>
+          </div>
+        </a>
+
+        <a class="dest-card" href="packages.html#kerala">
+          <!-- IMAGE PLACEHOLDER: Munnar — rolling green tea plantations. Recommended 600x750px -->
+          <img src="images/munnar.jpg" alt="Munnar" class="dest-img" loading="lazy">
+          <div class="dest-card-overlay">
+            <h3>Munnar</h3>
+            <p>Nature's Delight</p>
+            <span class="price-badge">From ₹7,500</span>
+          </div>
+        </a>
+
+        <a class="dest-card" href="packages.html#himachal">
+          <!-- IMAGE PLACEHOLDER: Manali — snow-capped Himalayan peaks. Recommended 600x750px -->
+          <img src="images/manali.jpg" alt="Manali" class="dest-img" loading="lazy">
+          <div class="dest-card-overlay">
+            <h3>Manali</h3>
+            <p>Adventure Calls</p>
+            <span class="price-badge">From ₹4,000</span>
+          </div>
+        </a>
+
+      </div>
+
+      <div class="dest-dots" id="destDots" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ============ OUR SERVICES ============ -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Our Services</h2>
+        <a href="services.html" class="link-arrow">Explore All Services
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card tone-blue">
+          <span class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22c2-6 6-10 10-10s8 4 10 10"/><path d="M12 12c2-4 2-8 0-10-2 2-2 6 0 10z"/></svg>
+          </span>
+          <h3>Holiday Packages</h3>
+          <p>Customized packages for families, couples &amp; friends.</p>
+        </div>
+
+        <div class="service-card tone-cream">
+          <span class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.6"/><path d="M2 21c0-3.5 2.7-6.3 6-6.3s6 2.8 6 6.3"/><path d="M14.5 15.2c2.6.3 4.5 2.7 4.5 5.8"/></svg>
+          </span>
+          <h3>Group Bookings</h3>
+          <p>Hassle-free travel for corporate &amp; groups.</p>
+        </div>
+
+        <div class="service-card tone-blue">
+          <span class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3 3 17M8 5 2 11l3 3M19 13l-6 6-3-3"/></svg>
+          </span>
+          <h3>Air Tickets</h3>
+          <p>Domestic &amp; international air ticket booking.</p>
+        </div>
+
+        <div class="service-card tone-cream">
+          <span class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8 18c.5-2 2-3 4-3s3.5 1 4 3"/></svg>
+          </span>
+          <h3>Visa Assistance</h3>
+          <p>Visa support for multiple countries.</p>
+        </div>
+
+        <div class="service-card tone-blue">
+          <span class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          </span>
+          <h3>Custom Tours</h3>
+          <p>Tailor-made itineraries built around you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-media">
+        <!-- IMAGE PLACEHOLDER: Three friends with arms raised facing a mountain sunrise (matches hero mood).
+             Recommended: 900x700px -->
+        <img src="images/about-us.jpg" alt="About SkyTrav" class="about-img" loading="lazy">
+      </div>
+
+      <div class="about-content">
+        <h2 class="section-title">About SkyTrav</h2>
+        <p>SkyTrav is a young and passionate travel company founded in June 2026 in Calicut. With a small but dedicated team of 4, we aim to provide unforgettable travel experiences with trusted service and care.</p>
+        <a href="about.html" class="link-arrow">Read Our Full Story
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+
+        <div class="trust-row">
+          <div class="trust-item">
+            <span class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </span>
+            <span>Trusted Service</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 12 22l-9-9V3h10z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
+            </span>
+            <span>Best Price Guarantee</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-8h3z"/><path d="M3 19a2 2 0 0 0 2 2h1v-8H3z"/></svg>
+            </span>
+            <span>24/7 Customer Support</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US (mobile-emphasis cards) ============ -->
+  <section class="section why-choose">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Why Choose SkyTrav?</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <span class="why-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <div>
+            <h3>Trusted Service</h3>
+            <p>Your journey is in safe hands.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <span class="why-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 12 22l-9-9V3h10z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
+          </span>
+          <div>
+            <h3>Best Price Guarantee</h3>
+            <p>We offer the best prices with no hidden charges.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <span class="why-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-8h3z"/><path d="M3 19a2 2 0 0 0 2 2h1v-8H3z"/></svg>
+          </span>
+          <div>
+            <h3>24/7 Customer Support</h3>
+            <p>We are here to help you anytime, anywhere.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BANNER ============ -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div class="cta-left">
+        <span class="cta-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </span>
+        <div>
+          <h2>Let's Plan Your Next Adventure!</h2>
+          <p>We are here to make your travel dreams come true.</p>
+        </div>
+      </div>
+      <a href="#contact" class="btn btn-primary btn-lg">
+        Contact Us
+        <span class="btn-icon-circle dark">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-content">
+        <h2 class="section-title">Contact Us</h2>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <a href="tel:+918086123456">+91 8086 123 456</a>
+          </li>
+          <li>
+            <span class="contact-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6 12 13 2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+            </span>
+            <a href="mailto:hello@skytrav.in">hello@skytrav.in</a>
+          </li>
+          <li>
+            <span class="contact-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span>Hilite Business Park, Calicut, India</span>
+          </li>
+          <li>
+            <span class="contact-icon whatsapp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.94 9.94 0 0 0 4.84 1.23h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2zm0 18.2h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.18-.54.06-.25-.12-1.04-.38-1.99-1.22-.73-.66-1.23-1.46-1.37-1.71-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43-.14-.01-.31-.01-.48-.01-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.06 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+            </span>
+            <a href="https://wa.me/916235741030" target="_blank" rel="noopener">Chat with us on WhatsApp</a>
+          </li>
+        </ul>
+
+        <a href="contact.html" class="link-arrow">Visit Our Full Contact Page
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <div class="contact-media">
+        <!-- IMAGE PLACEHOLDER: SkyTrav office building — Hilite Business Park, Calicut. Recommended 800x600px -->
+        <img src="images/office.jpg" alt="SkyTrav office building" class="contact-img" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="SkyTrav - Sky High Fun" class="footer-logo">
+
+      <div class="footer-social">
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/sky_trav?igsh=MTYxdDFsOGo1Nzhjaw=="
+           target="_blank"
+           rel="noopener"
+           aria-label="Instagram"
+           class="social-btn instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1"/>
+          </svg>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://facebook.com"
+           target="_blank"
+           rel="noopener"
+           aria-label="Facebook"
+           class="social-btn facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13 22v-9h3l.5-3.5H13V7.2c0-1 .3-1.7 1.8-1.7H17V2.3C16.6 2.2 15.4 2 14 2c-3 0-5 1.8-5 5.1V9.5H6V13h3v9h4z"/>
+          </svg>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/916235741030"
+           target="_blank"
+           rel="noopener"
+           aria-label="WhatsApp"
+           class="social-btn whatsapp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.94 9.94 0 0 0 4.84 1.23h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2z"/>
+          </svg>
+        </a>
+
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#holiday-packages">Holiday Packages</a></li>
+        <li><a href="services.html#group-bookings">Group Bookings</a></li>
+        <li><a href="services.html#air-tickets">Air Tickets</a></li>
+        <li><a href="services.html#visa-assistance">Visa Assistance</a></li>
+        <li><a href="services.html#custom-tours">Custom Tours</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <ul class="footer-contact">
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <a href="tel:+918086123456">+91 8086 123 456</a>
+        </li>
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 6 12 13 2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+          <a href="mailto:hello@skytrav.in">hello@skytrav.in</a>
+        </li>
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Hilite Business Park, Calicut, India</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; <span id="year">2026</span> SkyTrav. All Rights Reserved.</p>
+      <p>Made with <span class="heart">&#10084;&#65039;</span> for your next journey</p>
+    </div>
+  </div>
+</footer>
+
+<!-- back to top -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</button>
+
+<!-- ============ MOBILE STICKY CTA BAR ============
+     Hidden on desktop by default (see style.css "MOBILE STICKY CTA BAR").
+     Gives thumb-reach Call / WhatsApp buttons on phones, since the
+     header's phone number + "Plan My Trip" button are hidden on mobile
+     in favour of the hamburger menu. -->
+<div class="mobile-cta-bar">
+  <a href="tel:+918086123456" class="mobile-cta-btn call">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call Now
+  </a>
+  <a href="https://wa.me/916235741030" target="_blank" rel="noopener" class="mobile-cta-btn whatsapp">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.94 9.94 0 0 0 4.84 1.23h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2zm0 18.2h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.23-8.24 8.23z"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+/* =========================================================================
+   SkyTrav — Packages Page Style Sheet
+   ---------------------------------------------------------------------
+   This file ONLY contains styles for packages.html (the itinerary /
+   pricing page). It is loaded AFTER style.css, so it reuses every color,
+   font and spacing variable already defined in style.css's :root block
+   (--gold, --blue-brand, --navy-deep, --radius-lg, --shadow-card, etc.)
+   instead of re-declaring its own palette. If you ever change a brand
+   color, do it once in style.css and it updates here automatically.
+
+   Sections in this file:
+     1. Page banner (small hero at the top of the page)
+     2. Sticky destination quick-nav (pill buttons)
+     3. Destination section wrapper + heading
+     4. Variant tabs (e.g. "4N/5D" vs "5N/6D")
+     5. Day-by-day itinerary accordion
+     6. Inclusions / Exclusions two-column list
+     7. Pricing table
+     8. Mobile responsive tweaks
+   ========================================================================= */
+
+/* ---- 1. Page banner ------------------------------------------------- */
+.pkg-banner{
+  position:relative;
+  padding:64px 0 48px;
+  text-align:center;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(245,196,69,0.16), transparent 45%),
+    radial-gradient(circle at 85% 80%, rgba(35,96,143,0.12), transparent 45%),
+    var(--cream-soft);
+  overflow:hidden;
+}
+.pkg-banner .eyebrow{ margin-bottom:16px; }
+.pkg-banner-title{
+  font-size:2.4rem;
+  font-weight:700;
+  color:var(--navy-deep);
+  margin-bottom:14px;
+}
+.pkg-banner-sub{
+  max-width:560px;
+  margin:0 auto;
+  color:var(--text-body);
+  font-size:1rem;
+  line-height:1.7;
+}
+
+/* ---- 2. Sticky destination quick-nav ---------------------------------
+   A row of pill buttons — one per destination — that smooth-scrolls
+   down to that section. Sticks under the main site header so it's
+   always reachable while scrolling through a long page. */
+.pkg-quicknav{
+  position:sticky;
+  top:70px; /* sits just below .site-header; adjust if header height changes */
+  z-index:500;
+  background:rgba(251,247,237,0.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--border-soft);
+  padding:14px 0;
+}
+.pkg-quicknav-list{
+  display:flex;
+  gap:10px;
+  overflow-x:auto;
+  scrollbar-width:none;
+  padding:2px;
+}
+.pkg-quicknav-list::-webkit-scrollbar{ display:none; }
+.pkg-quicknav-link{
+  flex-shrink:0;
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:0.86rem;
+  color:var(--navy-deep);
+  background:var(--white);
+  border:1px solid var(--border-soft);
+  padding:9px 18px;
+  border-radius:999px;
+  transition:background .25s ease, color .25s ease, transform .25s ease, border-color .25s ease;
+  white-space:nowrap;
+}
+.pkg-quicknav-link:hover{ transform:translateY(-2px); border-color:var(--gold); }
+/* toggled on by packages.js (scroll-spy) when that section is in view */
+.pkg-quicknav-link.is-active{
+  background:var(--navy-deep);
+  color:var(--gold);
+  border-color:var(--navy-deep);
+}
+
+/* ---- 3. Destination section wrapper ----------------------------------- */
+.pkg-destination{
+  padding:64px 0;
+  border-bottom:1px solid var(--border-soft);
+  scroll-margin-top:150px; /* keeps the heading clear of the sticky header+quicknav when jumped to */
+}
+.pkg-destination:nth-child(even){ background:var(--cream-soft); }
+.pkg-dest-head{ max-width:720px; margin-bottom:32px; }
+.pkg-dest-tag{
+  display:inline-block;
+  background:var(--blue-soft);
+  color:var(--blue-brand);
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:0.72rem;
+  letter-spacing:0.06em;
+  padding:7px 14px;
+  border-radius:999px;
+  margin-bottom:14px;
+  text-transform:uppercase;
+}
+.pkg-dest-intro{ margin-top:12px; font-size:1rem; line-height:1.7; color:var(--text-body); }
+
+/* ---- 4. Variant tabs ("4N/5D" / "5N/6D" etc.) --------------------------
+   Every destination can offer more than one itinerary length. These
+   tabs swap which .pkg-variant-panel is visible; see packages.js. */
+.pkg-variant-tabs{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:28px;
+}
+.pkg-tab-btn{
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:0.9rem;
+  color:var(--navy-deep);
+  background:var(--white);
+  border:1px solid var(--border-soft);
+  padding:10px 20px;
+  border-radius:999px;
+  transition:background .25s ease, color .25s ease, box-shadow .25s ease;
+}
+.pkg-tab-btn:hover{ box-shadow:var(--shadow-soft); }
+.pkg-tab-btn.is-active{ background:var(--gold); border-color:var(--gold); color:var(--navy-deep); }
+
+.pkg-variant-panel{ display:none; }
+.pkg-variant-panel.is-active{ display:block; animation:pkgFadeIn .45s ease; }
+@keyframes pkgFadeIn{
+  from{ opacity:0; transform:translateY(10px); }
+  to{ opacity:1; transform:translateY(0); }
+}
+
+.pkg-variant-meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px 24px;
+  margin-bottom:24px;
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:0.85rem;
+  color:var(--navy-deep);
+}
+.pkg-variant-meta span{ display:flex; align-items:center; gap:8px; }
+.pkg-variant-meta svg{ color:var(--blue-brand); flex-shrink:0; }
+
+/* ---- 5. Two-column grid: itinerary (left) + sidebar (right) ------------ */
+.pkg-grid{
+  display:grid;
+  grid-template-columns:1.5fr 1fr;
+  gap:36px;
+  align-items:start;
+}
+.pkg-sub-heading{
+  font-family:var(--font-display);
+  font-size:1.15rem;
+  font-weight:700;
+  color:var(--navy-deep);
+  margin-bottom:16px;
+}
+
+/* ---- Day-by-day itinerary accordion ------------------------------------ */
+.accordion{ display:flex; flex-direction:column; gap:10px; }
+.accordion-item{
+  background:var(--white);
+  border-radius:var(--radius-md);
+  overflow:hidden;
+  box-shadow:0 4px 14px rgba(22,40,58,0.06);
+}
+.accordion-header{
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  background:none;
+  border:none;
+  text-align:left;
+  padding:16px 20px;
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:0.95rem;
+  color:var(--navy-deep);
+}
+.accordion-icon{
+  flex-shrink:0;
+  width:26px; height:26px;
+  border-radius:50%;
+  background:var(--blue-pale);
+  color:var(--blue-brand);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:1rem;
+  transition:transform .3s ease, background .3s ease, color .3s ease;
+}
+.accordion-item.is-open .accordion-icon{ transform:rotate(45deg); background:var(--gold); color:var(--navy-deep); }
+.accordion-body{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height .4s cubic-bezier(.2,.7,.2,1);
+}
+.accordion-body-inner{ padding:0 20px 18px; }
+.accordion-body-inner p{ font-size:0.92rem; line-height:1.7; color:var(--text-body); }
+.accordion-body-inner ul{ display:flex; flex-direction:column; gap:6px; }
+.accordion-body-inner li{ font-size:0.92rem; line-height:1.6; color:var(--text-body); padding-left:18px; position:relative; }
+.accordion-body-inner li::before{
+  content:"";
+  position:absolute; left:0; top:9px;
+  width:6px; height:6px;
+  border-radius:50%;
+  background:var(--gold-dark);
+}
+
+/* ---- 6. Sidebar: inclusions / exclusions + at-a-glance ------------------ */
+.pkg-side{ display:flex; flex-direction:column; gap:20px; }
+.pkg-incl-excl{
+  background:var(--white);
+  border-radius:var(--radius-lg);
+  padding:24px;
+  box-shadow:var(--shadow-card);
+}
+.pkg-incl-excl h4{
+  font-family:var(--font-display);
+  font-size:1rem;
+  font-weight:700;
+  margin-bottom:12px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.pkg-incl-excl h4.incl-title::before{ content:"✓"; color:#25B360; }
+.pkg-incl-excl h4.excl-title::before{ content:"✕"; color:#E24C4C; }
+.pkg-incl-excl ul{ display:flex; flex-direction:column; gap:8px; margin-bottom:20px; }
+.pkg-incl-excl ul:last-child{ margin-bottom:0; }
+.pkg-incl-excl li{ font-size:0.88rem; line-height:1.55; color:var(--text-body); padding-left:16px; position:relative; }
+.pkg-incl-excl li::before{
+  content:"";
+  position:absolute; left:0; top:8px;
+  width:5px; height:5px;
+  border-radius:50%;
+  background:var(--border-soft);
+}
+.pkg-incl-excl .incl-list li::before{ background:#25B360; }
+.pkg-incl-excl .excl-list li::before{ background:#E24C4C; }
+
+.pkg-cta-card{
+  background:var(--blue-brand);
+  border-radius:var(--radius-lg);
+  padding:24px;
+  color:var(--white);
+  text-align:center;
+}
+.pkg-cta-card p{ font-size:0.88rem; color:rgba(255,255,255,0.85); margin-bottom:14px; }
+.pkg-cta-card .btn{ width:100%; justify-content:center; }
+
+/* ---- 7. Pricing table ---------------------------------------------------- */
+.pkg-pricing{ margin-top:36px; }
+.pkg-table-wrap{
+  overflow-x:auto; /* lets wide tables scroll sideways on small screens instead of breaking layout */
+  border-radius:var(--radius-md);
+  box-shadow:var(--shadow-card);
+  -webkit-overflow-scrolling:touch;
+}
+.pkg-table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:560px; /* forces horizontal scroll on mobile rather than squashing columns unreadably */
+  background:var(--white);
+}
+.pkg-table thead th{
+  background:var(--blue-brand);
+  color:var(--white);
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:0.82rem;
+  text-transform:uppercase;
+  letter-spacing:0.03em;
+  padding:14px 16px;
+  text-align:left;
+  white-space:nowrap;
+}
+.pkg-table tbody td{
+  padding:13px 16px;
+  font-size:0.92rem;
+  color:var(--text-body);
+  border-bottom:1px solid var(--border-soft);
+  white-space:nowrap;
+}
+.pkg-table tbody tr:nth-child(even){ background:var(--cream-soft); }
+.pkg-table tbody tr:hover{ background:var(--blue-pale); }
+.pkg-table tbody td:first-child{ font-family:var(--font-display); font-weight:700; color:var(--navy-deep); }
+.pkg-note{ font-size:0.82rem; color:var(--text-muted); margin-top:12px; font-style:italic; }
+
+/* Seasonal pricing sometimes needs two stacked tables (e.g. Himachal/Kashmir) */
+.pkg-season-tabs{ display:flex; gap:8px; margin-bottom:14px; }
+.pkg-season-btn{
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:0.82rem;
+  color:var(--navy-deep);
+  background:var(--cream-soft);
+  border:1px solid var(--border-soft);
+  padding:7px 16px;
+  border-radius:999px;
+  transition:background .25s ease, color .25s ease;
+}
+.pkg-season-btn.is-active{ background:var(--navy-deep); color:var(--gold); border-color:var(--navy-deep); }
+.pkg-season-panel{ display:none; }
+.pkg-season-panel.is-active{ display:block; animation:pkgFadeIn .35s ease; }
+
+/* ---- 8. Mobile responsive tweaks ------------------------------------------ */
+@media (max-width:900px){
+  .pkg-banner{ padding:44px 0 36px; }
+  .pkg-banner-title{ font-size:1.7rem; }
+  .pkg-quicknav{ top:64px; }
+  .pkg-destination{ padding:44px 0; scroll-margin-top:190px; }
+  .pkg-grid{ grid-template-columns:1fr; gap:24px; }
+  .pkg-side{ order:2; }
+
+  /* Variant tabs ("4N/5D" / "5N/6D" / ...): on a phone, wrapping 3-5
+     pill buttons onto multiple lines eats vertical space and looks
+     messy. Instead, turn the row into a single horizontally-swipeable
+     strip — same touch pattern people already know from the quick-nav
+     pills above and the pricing tables below. */
+  .pkg-variant-tabs{
+    flex-wrap:nowrap;
+    overflow-x:auto;
+    scrollbar-width:none;
+    padding-bottom:4px;
+    -webkit-overflow-scrolling:touch;
+  }
+  .pkg-variant-tabs::-webkit-scrollbar{ display:none; }
+  .pkg-tab-btn{ flex-shrink:0; white-space:nowrap; }
+
+  .pkg-season-tabs{ flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; }
+  .pkg-season-tabs::-webkit-scrollbar{ display:none; }
+  .pkg-season-btn{ flex-shrink:0; white-space:nowrap; }
+
+  /* Pricing tables already scroll sideways (see .pkg-table-wrap /
+     .pkg-table above) but that isn't obvious until a visitor tries
+     swiping. A small "swipe" hint under the table, mobile-only, makes
+     the interaction discoverable. Pure CSS — no markup needed. */
+  .pkg-table-wrap{ position:relative; }
+  .pkg-pricing::after{
+    content:"⇠ Swipe the table to see all columns ⇢";
+    display:block;
+    text-align:center;
+    font-family:var(--font-display);
+    font-size:0.74rem;
+    font-weight:600;
+    color:var(--text-muted);
+    margin-top:10px;
+  }
+
+  .accordion-header{ font-size:0.9rem; padding:15px 16px; }
+  .pkg-incl-excl, .pkg-cta-card{ padding:20px; }
+}
+
+@media (max-width:520px){
+  .pkg-banner-title{ font-size:1.45rem; }
+  .pkg-banner-sub{ font-size:0.9rem; }
+  .pkg-dest-head .section-title{ font-size:1.3rem; }
+  .pkg-variant-meta{ font-size:0.78rem; gap:8px 16px; }
+}
